@@ -16,6 +16,7 @@ TCP/IP
  * Application
  * Transport
  * Internet
+
      [Sometimes combined into one layer]
  * Network Interface
  * Physical
