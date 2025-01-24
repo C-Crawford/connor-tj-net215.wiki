@@ -17,6 +17,13 @@ TCP/IP
  * Transport
  * Internet
 
-     [Sometimes combined into one layer]
+     _[Sometimes combined into one layer]_
  * Network Interface
  * Physical
+
+---
+
+Packet Headers: As data gets passed down through layers, it gets encapsulated / wrapped with headers that contain metadata
+* Ex: (Ethernet (IP (TCP (HTTP (Data)))))
+* The Physical layer doesn't typically add headers
+* Network Interface specifies communication details / protocols to access underlying medium
